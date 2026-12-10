@@ -1,20 +1,49 @@
-# Cem Çalış
+<h1 align="center">Cem Çalış</h1>
+<p align="center"><strong>Software Engineer · Full Stack & Mobile Development</strong></p>
+<p align="center">Türkiye · Open to international opportunities</p>
 
-Software Engineer based in Türkiye. I work on full-stack web applications, mobile apps and API integrations.
+<p align="center">
+  <a href="mailto:calicem18@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square"></a>
+  <a href="https://github.com/cemcalis?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Projects-24292f?style=flat-square&logo=github"></a>
+</p>
 
-### Selected projects
+## About
 
-- [HappyWays](https://github.com/cemcalis/happyways) — mobile application developed with React Native and Expo.
-- [Veri Terminali](https://github.com/cemcalis/veriterminali) — market data integrations and real-time provider connectivity.
-- [Biletim](https://github.com/cemcalis/biletim-front) — web application with a [separate backend](https://github.com/cemcalis/biletim-back).
-- [Fatura Yönetim](https://github.com/cemcalis/fatura-yonetim-front) — invoice management interface and [API](https://github.com/cemcalis/fatura-yonetim-back).
+I'm a software engineer working across web, mobile and backend development. My projects include business management systems, real-time financial data, mobile applications and websites with custom administration panels.
 
-### Technologies
+## Technical stack
 
-JavaScript, TypeScript, React, React Native, Next.js, Node.js, SQL, REST APIs and WebSockets.
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, JavaScript, TypeScript, HTML, CSS |
+| Mobile | React Native, Expo |
+| Backend | Node.js, NestJS, Express, REST APIs, WebSockets |
+| Data & deployment | PostgreSQL, SQLite, Prisma, Docker, Git |
 
-### Contact
+## Featured projects
 
-Open to software engineering opportunities and project collaborations.
+| Project | Overview | Stack |
+| --- | --- | --- |
+| [Alkarmo](https://github.com/cemcalis/alkarmo) | Travel agency CRM with reservations, operations and finance | React, Node.js, PostgreSQL |
+| [Veri Terminali](https://github.com/cemcalis/veriterminali) | Real-time market data integration | TypeScript, Node.js, WebSockets |
+| [HappyWays](https://github.com/cemcalis/happyways) | Mobile booking application | React Native, Expo |
+| [GSC Dental](https://github.com/cemcalis/gsc) | Clinic website, appointments and management panel | JavaScript, Node.js, CSS |
+| [Kavak Kırer Hukuk](https://github.com/cemcalis/kavak-kirer-hukuk) | Multilingual law firm website and content management | Next.js, NestJS, TypeScript |
+| Biletim ([Web](https://github.com/cemcalis/biletim-front) · [API](https://github.com/cemcalis/biletim-back)) | Ticket management application | Next.js, NestJS |
 
-[Email](mailto:calicem18@gmail.com)
+## Code breakdown
+
+| Language | Distribution | Share |
+| --- | --- | ---: |
+| JavaScript | `████████████░░░░░░░░` | 60.2% |
+| TypeScript | `███████░░░░░░░░░░░░░` | 36.1% |
+| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.7% |
+| HTML | `░░░░░░░░░░░░░░░░░░░░` | <0.1% |
+
+<sub>Source-file byte distribution across the featured repositories, measured December 10, 2026. Excludes dependency folders, build output and minified files. This is not a measure of coding time or proficiency.</sub>
+
+## Activity & contact
+
+- [GitHub contribution activity](https://github.com/cemcalis#contribution-graph)
+- [All repositories](https://github.com/cemcalis?tab=repositories)
+- [calicem18@gmail.com](mailto:calicem18@gmail.com)
