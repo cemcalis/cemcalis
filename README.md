@@ -1,6 +1,6 @@
 <h1 align="center">Cem Çalış</h1>
 <p align="center"><strong>Software Engineer · Full Stack & Mobile Development</strong></p>
-<p align="center">Türkiye · Open to international opportunities</p>
+<p align="center">Open to international software engineering opportunities</p>
 
 <p align="center">
   <a href="mailto:calicem18@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square"></a>
@@ -9,7 +9,9 @@
 
 ## About
 
-I'm a software engineer working across web, mobile and backend development. My projects include business management systems, real-time financial data, mobile applications and websites with custom administration panels.
+Software Engineering graduate from Near East University. I build applications across the full stack, from responsive user interfaces and mobile experiences to APIs, databases and deployment.
+
+My portfolio focuses on business operations, real-time data, and practical administration tools. I also completed a software engineering internship at Near East Technology, working on the HappyWays mobile application.
 
 ## Technical stack
 
@@ -24,10 +26,10 @@ I'm a software engineer working across web, mobile and backend development. My p
 
 | Project | Overview | Stack |
 | --- | --- | --- |
-| [Alkarmo](https://github.com/cemcalis/alkarmo) | Travel agency CRM with reservations, operations and finance | React, Node.js, PostgreSQL |
-| [Veri Terminali](https://github.com/cemcalis/veriterminali) | Real-time market data integration | TypeScript, Node.js, WebSockets |
+| [Alkarmo](https://github.com/cemcalis/alkarmo) | Travel agency CRM: reservations, operations, customer records and financial reporting | Preact, Node.js, PostgreSQL |
+| [Veri Terminali](https://github.com/cemcalis/veriterminali) | Real-time financial data, provider integrations and WebSocket connectivity | TypeScript, Node.js, WebSockets |
 | [HappyWays](https://github.com/cemcalis/happyways) | Mobile booking application | React Native, Expo |
-| [GSC Dental](https://github.com/cemcalis/gsc) | Clinic website, appointments and management panel | JavaScript, Node.js, CSS |
+| [GSC Dental](https://github.com/cemcalis/gsc) | Clinic website, appointments, patient and payment management; 168 passing tests in the public demo version | JavaScript, Node.js, CSS |
 | [Kavak Kırer Hukuk](https://github.com/cemcalis/kavak-kirer-hukuk) | Multilingual law firm website and content management | Next.js, NestJS, TypeScript |
 | Biletim ([Web](https://github.com/cemcalis/biletim-front) · [API](https://github.com/cemcalis/biletim-back)) | Ticket management application | Next.js, NestJS |
 
